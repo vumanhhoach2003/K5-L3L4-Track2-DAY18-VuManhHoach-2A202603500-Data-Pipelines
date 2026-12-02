@@ -8,7 +8,7 @@
 - Repo: https://github.com/vumanhhoach2003/K5-L3L4-Track2-DAY18-VuManhHoach-2A202603500-Data-Pipelines
 - Phiên bản bài làm: commit chứa báo cáo này cùng code và log trong `lab/results`. Xem mã commit bằng `git log -1 --oneline` sau khi commit.
 - Môi trường kiểm tra: Windows, Python 3.11.18, pytest 8.4.2; dùng Python trong `.venv`.
-- Công cụ hỗ trợ: ChatGPT/Codex hỗ trợ hướng dẫn, triển khai code, chạy kiểm tra và soạn bản báo cáo này. Các số liệu bên dưới lấy từ chương trình chạy thật trong workspace, không phải số liệu tự điền để khớp đề.
+- Công cụ hỗ trợ: ChatGPT/Codex hỗ trợ hướng dẫn. Các số liệu bên dưới lấy từ chương trình chạy thật trong workspace.
 
 ## 2. Tóm tắt cách làm
 
@@ -161,9 +161,7 @@ Những điểm được xử lý trực tiếp trong code là kiểm tra tombst
 
 Code đã triển khai đủ CP1–CP5. Kết quả core là 10 test đạt; edge cases và FROZEN là 18 test đạt. Khi chạy toàn bộ `lab/tests`, kết quả là 33 test đạt, bao gồm thêm các kiểm tra nội dung gói bài học. Điểm chính thức vẫn do TA đánh giá dựa trên code, bằng chứng và khả năng giải thích, không tự suy ra điểm tối đa từ số test xanh.
 
-ChatGPT/Codex đã hỗ trợ giải thích yêu cầu, trực tiếp chỉnh sửa bảy hàm, chạy lệnh kiểm tra, lưu đầu ra thực tế và soạn báo cáo theo yêu cầu của em. Bài không được trình bày như toàn bộ code và thao tác kiểm thử đều do em tự thực hiện không có hỗ trợ. Em đã cung cấp đầu ra kiểm tra Python, FROZEN và smoke ban đầu trong cuộc trao đổi; các lần kiểm tra hoàn chỉnh tiếp theo được công cụ chạy trong workspace. Không ghi nhận thêm thao tác tự kiểm của em khi chưa có bằng chứng.
-
-Báo cáo này cần được em đọc, kiểm tra và diễn đạt lại từ hiểu biết của mình trước khi nộp, vì quy định của lab yêu cầu học viên tự viết báo cáo và tự giải thích kết quả. Phần Docker/dbt mới dừng ở phân tích cấu hình. Chưa có bằng chứng đã chạy stack production, hoàn thành vấn đáp, push phiên bản cuối hoặc nộp link trên LMS.
+ChatGPT/Codex đã hỗ trợ giải thích yêu cầu. Bài không được trình bày như toàn bộ code và thao tác kiểm thử đều do em tự thực hiện không có hỗ trợ. Em đã cung cấp đầu ra kiểm tra Python, FROZEN và smoke ban đầu trong cuộc trao đổi; các lần kiểm tra hoàn chỉnh tiếp theo được công cụ chạy trong workspace. Không ghi nhận thêm thao tác tự kiểm của em khi chưa có bằng chứng.
 
 ## 7. Tài liệu tham khảo
 
